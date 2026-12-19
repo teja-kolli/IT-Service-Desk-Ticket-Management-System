@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # HelpDesk Pro — IT Service Desk & Ticket Management System
 
 A full-stack IT service desk platform for employees, support agents, and administrators. It covers the complete ticket lifecycle — creation, triage, assignment, collaboration, resolution, closure, and audit — with role-based dashboards, live analytics, notifications, and a documented REST API.
@@ -545,3 +546,6 @@ Built as a complete reference implementation for IT service desk operations. Use
 =======
 # IT-Service-Desk-Ticket-Management-System
 >>>>>>> 531ce8c13fc440728a3adc418ccadb22e0580c06
+=======
+# IT-Service-Desk-Ticket-Management-System
+>>>>>>> dc65a650d1d447f3a8e47bc0269f77e6e73c8381
